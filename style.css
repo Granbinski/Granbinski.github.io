@@ -1,13 +1,17 @@
-/* Padrão visual: branco predominante, azul-marinho no texto, topo e rodapé, dourado como destaque (cores do banner do LinkedIn). Fonte Sora. */
+/* Padrão visual synthwave contido: branco predominante, índigo no texto, topo e rodapé; degradê rosa → violeta como destaque. Fonte Sora. */
 :root {
   --bg: #ffffff;
-  --text: #0d1626;
-  --muted: #55606f;
-  --line: #e3e6ea;
-  --soft: #f4f5f7;
-  --navy: #0a1524;
-  --gold: #d6a446;
-  --gold-text: #8a6418;
+  --text: #15122b;
+  --muted: #5d5a73;
+  --line: #e6e4ef;
+  --soft: #f5f4fa;
+  --indigo: #120f26;
+  --violet: #8b6cff;
+  --accent-text: #6b4fe0;                                   /* violeta legível sobre branco */
+  --grad: linear-gradient(90deg, #ff5fa2, #8b6cff);          /* barras, botões e bordas */
+  --grad-text: linear-gradient(90deg, #e0337f, #6b4fe0);     /* palavras em degradê sobre branco */
+  --on-dark-muted: #b4b0d4;
+  --on-dark-hi: #ff7ab3;
 }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
@@ -19,29 +23,32 @@ body {
 }
 .wrap { max-width: 720px; margin: 0 auto; padding: 0 20px; }
 
-/* Topo azul-marinho, como o fundo das imagens */
-header.site { background: var(--navy); color: #fff; font-size: 14px; }
+/* Topo índigo, como o fundo das imagens, com a linha do horizonte em degradê */
+header.site { background: var(--indigo); color: #fff; font-size: 14px; border-bottom: 2px solid transparent; border-image: var(--grad) 1; }
 header.site .wrap { display: flex; justify-content: space-between; align-items: center; padding-top: 18px; padding-bottom: 18px; gap: 12px; flex-wrap: wrap; }
 header.site a { color: #fff; text-decoration: none; }
 header.site .name { font-weight: 600; letter-spacing: -.01em; font-size: 16px; }
-header.site nav a { color: #a9b6c8; margin-left: 20px; }
-header.site nav a:hover { color: #e6b85c; }
+header.site nav a { color: var(--on-dark-muted); margin-left: 20px; }
+header.site nav a:hover { color: var(--on-dark-hi); }
 
 h1, h2, h3 { font-weight: 600; letter-spacing: -.025em; }
 h1 { font-size: clamp(32px, 7vw, 52px); line-height: 1.06; margin: 56px 0 20px; text-wrap: balance; }
-h1 em, h2 em { font-style: normal; color: var(--gold-text); }
-h2 { font-size: 27px; line-height: 1.2; margin: 64px 0 8px; padding-top: 18px; border-top: 3px solid var(--navy); }
+h1 em, h2 em {
+  font-style: normal; color: var(--accent-text);
+  background: var(--grad-text); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+}
+h2 { font-size: 27px; line-height: 1.2; margin: 64px 0 8px; padding-top: 18px; border-top: 3px solid var(--indigo); }
 h3 { font-size: 22px; line-height: 1.25; margin: 0 0 4px; }
 p { margin: 0 0 18px; }
-a { color: var(--gold-text); text-underline-offset: 3px; }
-a:hover { color: var(--navy); }
+a { color: var(--accent-text); text-underline-offset: 3px; }
+a:hover { color: var(--indigo); }
 .lead { font-size: 19px; color: var(--muted); }
 .meta { font-size: 13px; color: var(--muted); margin-bottom: 28px; }
 
 .disclosure {
   font-size: 13.5px; line-height: 1.6;
   background: var(--soft);
-  border-left: 4px solid var(--gold);
+  border-left: 4px solid var(--violet);
   padding: 14px 18px;
   margin: 0 0 32px;
 }
@@ -53,9 +60,9 @@ a:hover { color: var(--navy); }
 }
 .toc strong { font-weight: 600; }
 .toc ol { margin: 8px 0 0; padding-left: 26px; }
-.toc li::marker { color: var(--gold-text); font-weight: 600; font-variant-numeric: tabular-nums; }
+.toc li::marker { color: var(--accent-text); font-weight: 600; font-variant-numeric: tabular-nums; }
 .toc a { color: var(--text); text-decoration: none; }
-.toc a:hover { color: var(--gold-text); }
+.toc a:hover { color: var(--accent-text); }
 
 .book {
   border: 1px solid var(--line);
@@ -64,8 +71,10 @@ a:hover { color: var(--navy); }
   scroll-margin-top: 20px;
 }
 .book .num {
+  display: inline-block;
   font-size: 44px; font-weight: 700; line-height: 1; letter-spacing: -.04em;
-  color: var(--gold-text); font-variant-numeric: tabular-nums;
+  color: var(--accent-text); font-variant-numeric: tabular-nums;
+  background: var(--grad-text); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
   margin-bottom: 12px;
 }
 .book .author { font-size: 14px; color: var(--muted); margin-bottom: 16px; }
@@ -77,22 +86,21 @@ a:hover { color: var(--navy); }
 .btn {
   display: inline-block;
   font-size: 15px; font-weight: 600;
-  background: var(--gold); color: var(--navy);
+  background: var(--grad); color: var(--indigo);
   text-decoration: none;
   padding: 12px 20px; margin: 0 0 18px;
-  transition: background .15s;
 }
-.btn:hover { background: var(--navy); color: #fff; }
+.btn:hover { background: var(--indigo); color: #fff; }
 
 .cards { list-style: none; padding: 0; margin: 24px 0; }
-.cards li { border: 1px solid var(--line); border-left: 4px solid var(--gold); padding: 20px 22px; margin-bottom: 14px; }
+.cards li { border: 1px solid var(--line); border-left: 4px solid var(--violet); padding: 20px 22px; margin-bottom: 14px; }
 .cards a { color: var(--text); text-decoration: none; font-weight: 600; font-size: 21px; letter-spacing: -.02em; line-height: 1.3; }
-.cards a:hover { color: var(--gold-text); }
+.cards a:hover { color: var(--accent-text); }
 .cards p { color: var(--muted); margin: 6px 0 0; font-size: 15px; }
 
-/* Rodapé azul-marinho, fechando como as imagens */
-footer.site { background: var(--navy); color: #a9b6c8; margin-top: 72px; font-size: 13.5px; }
+/* Rodapé índigo, fechando como as imagens */
+footer.site { background: var(--indigo); color: var(--on-dark-muted); margin-top: 72px; font-size: 13.5px; border-top: 2px solid transparent; border-image: var(--grad) 1; }
 footer.site .wrap { padding-top: 28px; padding-bottom: 40px; }
 footer.site strong { color: #fff; font-weight: 600; }
 footer.site a { color: #fff; }
-footer.site a:hover { color: #e6b85c; }
+footer.site a:hover { color: var(--on-dark-hi); }
