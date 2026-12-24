@@ -3,21 +3,35 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Inacio Grandini | Vendas consultivas e área comercial</title>
-<meta name="description" content="Inacio Grandini Ulbinski, auxiliar comercial e estudante de Direito. Artigos sobre vendas consultivas, follow-up, atendimento por WhatsApp e livros de vendas.">
+<title>Inacio Grandini | Livros, vendas e conversas</title>
+<meta name="description" content="Inacio Grandini Ulbinski trabalha na área comercial, estuda Direito e escreve sobre livros, vendas e as conversas em que alguém decide.">
 <meta name="author" content="Inacio Grandini Ulbinski">
+<meta name="theme-color" content="#0b0918">
+<link rel="canonical" href="https://granbinski.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Inacio Grandini">
+<meta property="og:title" content="Inacio Grandini">
+<meta property="og:description" content="Inacio Grandini Ulbinski trabalha na área comercial, estuda Direito e escreve sobre livros, vendas e as conversas em que alguém decide.">
+<meta property="og:url" content="https://granbinski.github.io/">
+<meta property="og:image" content="https://granbinski.github.io/capa.png?v=4">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta property="og:image:alt" content="Ilustração em pixel art de uma pessoa lendo à noite diante de uma janela com a cidade ao fundo">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=4">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Inacio Grandini Ulbinski",
   "alternateName": "Inacio Grandini",
-  "jobTitle": "Auxiliar Comercial",
-  "knowsAbout": ["Vendas consultivas", "Follow-up comercial", "Atendimento por WhatsApp", "CRM"],
+  "description": "Trabalha na área comercial e estuda Direito",
+  "knowsAbout": ["Vendas consultivas", "Negociação", "Atendimento por WhatsApp", "Livros de vendas"],
+  "url": "https://granbinski.github.io/",
   "sameAs": ["https://www.linkedin.com/in/inaciogranbinski/"]
 }
 </script>
@@ -26,26 +40,50 @@
 <header class="site">
   <div class="wrap">
     <a class="name" href="./">Inacio Grandini</a>
-    <nav><a href="./">Artigos</a><a href="https://www.linkedin.com/in/inaciogranbinski/" rel="me">LinkedIn</a></nav>
+    <nav aria-label="Principal"><a href="livros-de-vendas/">Livros</a><a href="https://www.linkedin.com/in/inaciogranbinski/" rel="me">LinkedIn</a></nav>
   </div>
 </header>
 
-<main class="wrap">
-  <h1>Inacio Grandini</h1>
-  <p class="lead">Trabalho na área comercial com vendas consultivas, follow-up e atendimento por WhatsApp. Estudo Direito. Aqui eu guardo o que aprendo sobre vendas, em artigos mais completos do que cabe num post.</p>
+<main>
+  <div class="hero">
+    <img class="hero-img" src="img/topo.webp" width="1536" height="768" alt="" fetchpriority="high">
+    <div class="wrap">
+      <h1>Todo mundo vende <em>alguma coisa</em></h1>
+      <p class="lead">Um produto, uma ideia, um prazo, o próprio trabalho. Escrevo sobre a hora em que alguém ouve isso e decide.</p>
+      <a class="btn" href="livros-de-vendas/">Ver os 13 livros</a>
+    </div>
+  </div>
 
-  <h2>Artigos</h2>
-  <ul class="cards">
-    <li>
-      <a href="livros-de-vendas/">13 livros que mudaram minha visão sobre vendas</a>
-      <p>A ideia central de cada um, o que ele mudou na minha rotina e para quem ele serve.</p>
-    </li>
+  <section class="wrap" aria-labelledby="estante">
+    <h2 id="estante">A estante</h2>
+    <p>Treze livros sobre vender, negociar e entender quem está do outro lado. Cada capa leva à ideia do livro e a uma cena para testar.</p>
+  </section>
+  <ul class="estante" tabindex="0" aria-label="Livros da estante, role para o lado">
+    <li><a href="livros-de-vendas/#spin" aria-label="Alcançando excelência em vendas: SPIN Selling, de Neil Rackham"><span class="capa"><img src="img/spin.webp" width="560" height="840" alt=""><span class="capa-t" aria-hidden="true">SPIN Selling</span></span></a></li>
+    <li><a href="livros-de-vendas/#desafiadora" aria-label="A venda desafiadora, de Matthew Dixon e Brent Adamson"><span class="capa"><img src="img/desafiadora.webp" width="560" height="840" alt=""><span class="capa-t" aria-hidden="true">A venda desafiadora</span></span></a></li>
+    <li><a href="livros-de-vendas/#objecoes" aria-label="Como lidar com objeções de vendas, de Isaac Martins"><span class="capa"><img src="img/objecoes.webp" width="560" height="840" alt=""><span class="capa-t" aria-hidden="true">Como lidar com objeções</span></span></a></li>
+    <li><a href="livros-de-vendas/#receita" aria-label="Receita Previsível, de Aaron Ross e Marylou Tyler"><span class="capa"><img src="img/receita.webp" width="560" height="840" alt=""><span class="capa-t" aria-hidden="true">Receita Previsível</span></span></a></li>
+    <li><a href="livros-de-vendas/#girard" aria-label="Como vender qualquer coisa a qualquer um, de Joe Girard e Stanley H. Brown"><span class="capa"><img src="img/girard.webp" width="560" height="840" alt=""><span class="capa-t" aria-hidden="true">Como vender qualquer coisa a qualquer um</span></span></a></li>
+    <li><a href="livros-de-vendas/#biblia" aria-label="A bíblia de vendas, de Jeffrey Gitomer"><span class="capa"><img src="img/biblia.webp" width="560" height="840" alt=""><span class="capa-t" aria-hidden="true">A bíblia de vendas</span></span></a></li>
+    <li><a href="livros-de-vendas/#cardone" aria-label="Venda ou seja vendido, de Grant Cardone"><span class="capa"><img src="img/cardone.webp" width="560" height="840" alt=""><span class="capa-t" aria-hidden="true">Venda ou seja vendido</span></span></a></li>
+    <li><a href="livros-de-vendas/#ie" aria-label="Inteligência emocional em vendas, de Jeb Blount"><span class="capa"><img src="img/ie.webp" width="560" height="840" alt=""><span class="capa-t" aria-hidden="true">Inteligência emocional em vendas</span></span></a></li>
+    <li><a href="livros-de-vendas/#neurovendas" aria-label="Neurovendas, de Simon Hazeldine"><span class="capa"><img src="img/neurovendas.webp" width="560" height="840" alt=""><span class="capa-t" aria-hidden="true">Neurovendas</span></span></a></li>
+    <li><a href="livros-de-vendas/#mente" aria-label="Mente nas vendas, de Grazi Guaspari"><span class="capa"><img src="img/mente.webp" width="560" height="840" alt=""><span class="capa-t" aria-hidden="true">Mente nas vendas</span></span></a></li>
+    <li><a href="livros-de-vendas/#cliente" aria-label="O cliente percebe, de João Branco"><span class="capa"><img src="img/cliente.webp" width="560" height="840" alt=""><span class="capa-t" aria-hidden="true">O cliente percebe</span></span></a></li>
+    <li><a href="livros-de-vendas/#marca" aria-label="Todos somos uma marca, de Alfredo Soares"><span class="capa"><img src="img/marca.webp" width="560" height="840" alt=""><span class="capa-t" aria-hidden="true">Todos somos uma marca</span></span></a></li>
+    <li><a href="livros-de-vendas/#mundo" aria-label="O mundo à venda, de Javier Blas e Jack Farchy"><span class="capa"><img src="img/mundo.webp" width="560" height="840" alt=""><span class="capa-t" aria-hidden="true">O mundo à venda</span></span></a></li>
   </ul>
+
+  <section class="wrap" aria-labelledby="quem">
+    <h2 id="quem">Quem escreve</h2>
+    <p>Sou Inacio Grandini Ulbinski. Trabalho na área comercial, com vendas consultivas, follow-up e atendimento por WhatsApp, e estudo Direito. Nos dois lugares, uma frase mal escrita custa caro.</p>
+    <p>No <a href="https://www.linkedin.com/in/inaciogranbinski/" rel="me">LinkedIn</a> publico textos curtos. Aqui ficam os que precisam de mais espaço.</p>
+  </section>
 </main>
 
 <footer class="site">
   <div class="wrap">
-    <p><strong>Inacio Grandini Ulbinski</strong> · <a href="https://www.linkedin.com/in/inaciogranbinski/" rel="me">LinkedIn</a></p>
+    <p><strong>Inacio Grandini Ulbinski</strong>, área comercial e estudante de Direito. <a href="https://www.linkedin.com/in/inaciogranbinski/" rel="me">LinkedIn</a></p>
     <p>Algumas páginas têm links de afiliado. Como Associado da Amazon, ganho com compras qualificadas.</p>
   </div>
 </footer>
