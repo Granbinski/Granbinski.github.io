@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://granbinski.github.io/sitemap.xml
